@@ -1,0 +1,9 @@
+{
+ "mcpServers":{
+  "leadmaxx":{
+   "command":"node",
+   "args":["/ABSOLUTE/PATH/TO/Leadmaxx/mcp-server/dist/index.js"],
+   "env":{"LEADMAXX_API_URL":"http://localhost:3000","LEADMAXX_AGENT_TOKEN":"SET_A_SCOPED_TOKEN"}
+  }
+ }
+}
